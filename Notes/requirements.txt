@@ -1,0 +1,77 @@
+this is the api key for the google generative ai
+
+first create a virtual environment using the command
+python -m venv venv
+
+then activate the virtual environment using the command
+.\venv\Scripts\activate
+
+then
+the requirements which i need to run the project are 
+
+install the google generative ai package
+pip install google-generative-ai
+pip install python-dotenv
+
+then
+
+
+install the C/C++ build tools for windows
+
+this is the link for the build tools
+https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
+After selecting "Desktop development with C++", review the list of optional components in the right pane. The defaults for this workload include:
+    1.MSVC v142 - VS 2019 C++ x64/x86 build tools (or newer version depending on installer)
+    2.Windows 10 SDK (or newer SDK version)
+    3.C++ CMake tools for Windows
+    4.Any others preselected for native development - you can leave them as is.
+
+You can uncheck optional extras like:
+    1.C++/CLI support
+    2.MFC/ATL
+    4.Clang tools for Windows
+    5.c++ address sanitizer
+
+Anything you don’t specifically need to reduce download size.
+Click Install.
+
+then upgrage the pip
+pip install --upgrade pip
+
+then install the TTS package
+pip install TTS
+
+then install the speech recognition package
+pip install SpeechRecognition
+
+then install the pygame package
+pip install pygame
+
+then install espeak-ng
+this is avalailable in github
+
+https://github.com/espeak-ng/espeak-ng/releases
+scroll down and download the espeak-ng.msi file
+
+this is for phase 4
+
+first create a picovoice account
+https://picovoice.ai/
+create a new project and download the wake word file for windows
+also copy the access token for the model
+
+then install the picovoice package  
+pip install pvporcupine
+
+then install pyautogui
+pip install pyautogui
+
+then install winshell
+pip install winshell
+
+then install pywhatkit
+pip install pywhatkit
+
+
+
